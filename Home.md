@@ -5,7 +5,6 @@
 学习 spring boot 的个人笔记。
 
 ## 入门篇（Basics）
-
 * [SpringBoot(一)_快速实战搭建项目](https://github.com/runzhenghengbin/SpringBoot/wiki/1-springboot-kuai-su-da-jian)
 * [SpringBoot(二)_项目属性配置](https://github.com/runzhenghengbin/SpringBoot/wiki/2-springboot-shu-xing-pei-zhi)
 * [SpringBoot(三)_controller的使用](https://github.com/runzhenghengbin/SpringBoot/wiki/3-springboot-controller-shi-yong)
