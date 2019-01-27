@@ -20,6 +20,12 @@
 * [SpringBoot(十三)_springboot实现预览pdf](https://github.com/runzhenghengbin/SpringBoot/wiki/13-springboot-pdf-view)
 * [SpringBoot(十四)_springboot整合JasperReport6.6.0](https://github.com/runzhenghengbin/SpringBoot/wiki/14-springboot-jasperreport-6.6.0)
 
+## 附录（Appendix）
 
+### Feedback
+
+	- email ： 923604825@qq.com
+
+	- blog ： [kevin-养码青年](https://www.cnblogs.com/zhenghengbin/)
 
 
